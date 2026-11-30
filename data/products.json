@@ -1,6 +1,6 @@
 {
   "siteName": "Best Picks",
-  "checked": "November 16, 2026",
+  "checked": "November 30, 2026",
   "categories": [
     {
       "slug": "scanners",
@@ -178,10 +178,10 @@
         },
         {
           "brand": "Elgato",
-          "name": "Cam Link 4K",
-          "asin": "B07K3FN5MR",
-          "blurb": "The Cam Link 4K turns a camera with a clean HDMI output into a webcam for a stream or a call, at 1080p60 or 4K if the camera can send it. It does not add a microphone, and a phone needs the right HDMI adapter before this dongle will see it.",
-          "note": "In stock when checked. Very large owner record."
+          "name": "4K X Capture Card",
+          "asin": "B0CPFWXMBL",
+          "blurb": "The 4K X is Elgato's USB capture card for turning an HDMI camera or a console into a source for a stream or a call, with an HDMI output so a monitor can stay in the chain. It does not add a microphone, and a phone needs an HDMI adapter before the card will see it.",
+          "note": "Replaces Cam Link 4K B07K3FN5MR. On November 30, 2026 Amazon showed no featured offers, and the only offer was a used unit from a third-party seller. The 4K X was in stock, ships from and sold by Amazon.com."
         },
         {
           "brand": "ULANZI",
@@ -219,7 +219,7 @@
           "name": "Rio 6-Quart 7-in-1 Electric Pressure Cooker, Sea Salt",
           "asin": "B0FBK1XHXR",
           "blurb": "Wirecutter's current multi-cooker pick is the Instant Pot Rio in the 6-quart size: pressure, slow cook, sauté, steam, rice, yogurt, and keep-warm. This page is the Sea Salt color of that cooker, and the inner pot and lid go in the dishwasher.",
-          "note": "Wirecutter pick. Sea Salt, in stock and sold by Amazon.com when checked November 16, 2026. The black listing B0B4PQDFCL was down to a few units at a price well above its usual level."
+          "note": "Wirecutter pick, still the 6-quart Rio. On November 30, 2026 the Sea Salt page said temporarily out of stock, and the black 6-quart had no featured offer. Kept because Amazon calls the Sea Salt gap temporary and this is still Wirecutter's multi-cooker."
         },
         {
           "brand": "OXO",
@@ -282,24 +282,24 @@
         },
         {
           "brand": "Black Diamond",
-          "name": "Spot 400 Headlamp",
-          "asin": "B09NQK1TWR",
-          "blurb": "The Spot 400 is Black Diamond's compact camp headlamp, with a white beam, a red night mode, and a waterproof body that runs on the AAA cells in the box. Pack spare batteries for anything longer than a weekend.",
-          "note": "Add to cart, limited quantity, when rechecked."
+          "name": "Spot 400 Headlamp, BD Octane",
+          "asin": "B0H1R5446C",
+          "blurb": "The Spot 400 is Black Diamond's compact camp headlamp, with a white beam, a red night mode, and a waterproof body that runs on the AAA cells in the box. This page is the BD Octane color, and it can also take Black Diamond's optional rechargeable pack.",
+          "note": "Replaces the older Octane listing B09NQK1TWR, which had no featured offer on November 30, 2026. This BD Octane AAA model was in stock and sold by Black Diamond Equipment."
         },
         {
           "brand": "Coleman",
-          "name": "Sundome Camping Tent",
-          "asin": "B0D7QHY574",
-          "blurb": "The Sundome is Coleman's basic dome for a first campsite or a festival field: a rainfly, windows, and pole sleeves that do not fight you. The listing covers more than one capacity, so confirm the person count, and treat it as fair-weather shelter rather than a four-season tent.",
-          "note": "Add to cart when rechecked. Size options on the listing."
+          "name": "Skydome 4-Person Camping Tent, Blue",
+          "asin": "B0D7QG9H85",
+          "blurb": "The Skydome is Coleman's current dome for a first campsite, with pre-attached poles and a rainfly, and the listing says the walls give it more headroom than Coleman's older domes. This page is the 4-person blue tent, and it is fair-weather shelter rather than a four-season tent.",
+          "note": "Replaces Sundome B0D7QHY574. On November 30, 2026 that 4-person navy page had no featured offer, and Coleman's own 4-person Sundome page was out of stock. This Skydome is the 4-person blue, in stock, ships from and sold by Amazon.com."
         },
         {
           "brand": "RTIC",
           "name": "30-Can Ultra-Tough Soft Cooler, Berry Jam",
-          "asin": "B08P9VJPJK",
+          "asin": "B0HQ7GSY9C",
           "blurb": "RTIC's 30-can soft cooler is the lake bag that is built to float and zip shut, so a tippy canoe does not automatically donate lunch to the water. This page is the Berry Jam color, and it is easier to carry down a dock than a hard cooler, though it is not a week-long ice bunker.",
-          "note": "Live title is Berry Jam when checked November 9, 2026. Same 30-can Ultra-Tough cooler."
+          "note": "Same 30-can Ultra-Tough cooler, Berry Jam. The old ASIN B08P9VJPJK is no longer in the color family. This page was in stock and sold by RTIC Outdoors on November 30, 2026."
         }
       ]
     }
