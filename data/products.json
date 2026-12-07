@@ -1,6 +1,6 @@
 {
   "siteName": "Best Picks",
-  "checked": "November 16, 2026",
+  "checked": "December 7, 2026",
   "categories": [
     {
       "slug": "scanners",
@@ -178,10 +178,10 @@
         },
         {
           "brand": "Elgato",
-          "name": "Cam Link 4K",
-          "asin": "B07K3FN5MR",
-          "blurb": "The Cam Link 4K turns a camera with a clean HDMI output into a webcam for a stream or a call, at 1080p60 or 4K if the camera can send it. It does not add a microphone, and a phone needs the right HDMI adapter before this dongle will see it.",
-          "note": "In stock when checked. Very large owner record."
+          "name": "4K X Capture Card",
+          "asin": "B0CPFWXMBL",
+          "blurb": "The 4K X is Elgato's external capture card for a camera or a console with HDMI: it sends the picture to a computer for a stream or a call, and it can pass that picture through to a screen. It does not add a microphone, and a phone needs the right HDMI adapter before the card will see it.",
+          "note": "Replaces Cam Link 4K B07K3FN5MR. On December 7, 2026 that listing said currently unavailable and the offer list had no featured offers. The 4K X was in stock and sold by Amazon.com."
         },
         {
           "brand": "ULANZI",
@@ -216,10 +216,10 @@
         },
         {
           "brand": "Instant Pot",
-          "name": "Rio 6-Quart 7-in-1 Electric Pressure Cooker, Sea Salt",
-          "asin": "B0FBK1XHXR",
-          "blurb": "Wirecutter's current multi-cooker pick is the Instant Pot Rio in the 6-quart size: pressure, slow cook, sauté, steam, rice, yogurt, and keep-warm. This page is the Sea Salt color of that cooker, and the inner pot and lid go in the dishwasher.",
-          "note": "Wirecutter pick. Sea Salt, in stock and sold by Amazon.com when checked November 16, 2026. The black listing B0B4PQDFCL was down to a few units at a price well above its usual level."
+          "name": "Duo 6-Quart 7-in-1 Electric Pressure Cooker",
+          "asin": "B00FLYWNYQ",
+          "blurb": "The Duo is the long-running 6-quart Instant Pot: pressure, slow cook, sauté, steam, rice, yogurt, and keep-warm. The inner pot and the lid go in the dishwasher, and the power cord stays attached to the base.",
+          "note": "Replaces Sea Salt Rio B0FBK1XHXR. On December 7, 2026 that buy box was one used unit from Amazon Resale, and the black Rio B0B4PQDFCL was temporarily out of stock. The Duo was in stock and sold by Amazon.com. Wirecutter still named the Rio on February 24, 2026, but that 6-quart size had no new offer."
         },
         {
           "brand": "OXO",
